@@ -68,27 +68,47 @@
     "camera": [
       "LA.UM.8.12.r1-11900-sm8250.0/camx",
       "LA.UM.8.12.r1-11900-sm8250.0/chi-cdk",
-      "LA.UM.8.12.r1-11900-sm8250.0/camera-devicetree"
+      "LA.UM.8.12.r1-11900-sm8250.0/camera-devicetree",
+      "android-t-qcom/frameworks/av/camera",
+      "android-t-qcom/frameworks/av/services/camera",
+      "android-t-qcom/hardware/interfaces/camera",
+      "android-t-qcom/system/media/camera"
     ],
     "audio": [
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio",
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-cal",
+      "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-external",
+      "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-auto",
+      "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-auto-cal",
       "LA.UM.8.12.r1-11900-sm8250.0/bluetooth",
-      "android-t-qcom/frameworks/av"
+      "android-t-qcom/frameworks/av",
+      "android-t-qcom/hardware/interfaces/audio",
+      "android-t-qcom/hardware/interfaces/soundtrigger",
+      "android-t-qcom/system/media/audio"
     ],
     "display": [
       "LA.UM.8.12.r1-11900-sm8250.0/display",
       "LA.UM.8.12.r1-11900-sm8250.0/display-devicetree",
-      "android-t-qcom/frameworks/native"
+      "LA.UM.8.12.r1-11900-sm8250.0/gles",
+      "android-t-qcom/frameworks/native",
+      "android-t-qcom/hardware/interfaces/graphics"
     ],
     "radio": [
       "LA.UM.8.12.r1-11900-sm8250.0/qcril",
       "LA.UM.8.12.r1-11900-sm8250.0/qcril-hal",
-      "LA.UM.8.12.r1-11900-sm8250.0/qmi"
+      "LA.UM.8.12.r1-11900-sm8250.0/qcril-qmi-services",
+      "LA.UM.8.12.r1-11900-sm8250.0/qcril-qmi-services-headers",
+      "LA.UM.8.12.r1-11900-sm8250.0/qmi",
+      "LA.UM.8.12.r1-11900-sm8250.0/qmi-framework",
+      "android-t-qcom/hardware/interfaces/radio",
+      "android-t-qcom/hardware/ril"
     ],
     "performance": [
       "LA.UM.8.12.r1-11900-sm8250.0/android-perf",
-      "LA.UM.8.12.r1-11900-sm8250.0/thermal-engine"
+      "LA.UM.8.12.r1-11900-sm8250.0/thermal-engine",
+      "LA.UM.8.12.r1-11900-sm8250.0/platform-boost",
+      "android-t-qcom/hardware/interfaces/power",
+      "android-t-qcom/hardware/interfaces/thermal"
     ],
     "external": [
       "android-t-qcom/external"
@@ -105,23 +125,36 @@
     "video": [
       "LA.UM.8.12.r1-11900-sm8250.0/mm-video",
       "LA.UM.8.12.r1-11900-sm8250.0/mm-video-utils",
+      "LA.UM.8.12.r1-11900-sm8250.0/mm-core",
       "LA.UM.8.12.r1-11900-sm8250.0/vpp",
-      "LA.UM.8.12.r1-11900-sm8250.0/wfd"
+      "LA.UM.8.12.r1-11900-sm8250.0/wfd",
+      "android-t-qcom/hardware/interfaces/media"
     ],
     "sensors": [
-      "LA.UM.8.12.r1-11900-sm8250.0/sensors-see"
+      "LA.UM.8.12.r1-11900-sm8250.0/sensors-see",
+      "android-t-qcom/hardware/interfaces/sensors",
+      "android-t-qcom/system/chre"
     ],
     "gps": [
       "LA.UM.8.12.r1-11900-sm8250.0/gps",
-      "LA.UM.8.12.r1-11900-sm8250.0/gps-release"
+      "LA.UM.8.12.r1-11900-sm8250.0/gps-release",
+      "android-t-qcom/hardware/interfaces/gnss"
     ],
     "wifi": [
       "LA.UM.8.12.r1-11900-sm8250.0/wlan",
-      "LA.UM.8.12.r1-11900-sm8250.0/wigig"
+      "LA.UM.8.12.r1-11900-sm8250.0/wigig",
+      "android-t-qcom/hardware/interfaces/wifi"
     ],
     "security": [
       "LA.UM.8.12.r1-11900-sm8250.0/securemsm",
-      "LA.UM.8.12.r1-11900-sm8250.0/sectools"
+      "LA.UM.8.12.r1-11900-sm8250.0/sectools",
+      "android-t-qcom/system/security",
+      "android-t-qcom/system/sepolicy",
+      "android-t-qcom/system/keymaster",
+      "android-t-qcom/system/gatekeeper",
+      "android-t-qcom/hardware/interfaces/security",
+      "android-t-qcom/hardware/interfaces/keymaster",
+      "android-t-qcom/hardware/interfaces/gatekeeper"
     ],
     "telephony": [
       "LA.UM.8.12.r1-11900-sm8250.0/telephony-apps",
@@ -137,12 +170,39 @@
     ],
     "interfaces": [
       "android-t-qcom/hardware/interfaces",
-      "LA.UM.8.12.r1-11900-sm8250.0/interfaces"
+      "android-t-qcom/vendor/qcom/proprietary/interfaces",
+      "android-t-qcom/vendor/qcom/opensource/commonsys-intf",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys-intf",
+      "LA.UM.8.12.r1-11900-sm8250.0/interfaces",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys-intf"
     ],
     "nfc": [
       "LA.UM.8.12.r1-11900-sm8250.0/nqnfc-firmware",
       "android-t-qcom/hardware/nxp",
-      "android-t-qcom/vendor/nxp"
+      "android-t-qcom/vendor/nxp",
+      "android-t-qcom/hardware/interfaces/nfc",
+      "android-t-qcom/system/nfc"
+    ],
+    "bluetooth": [
+      "LA.UM.8.12.r1-11900-sm8250.0/bluetooth",
+      "android-t-qcom/hardware/interfaces/bluetooth"
+    ],
+    "sepolicy": [
+      "android-t-qcom/system/sepolicy"
+    ],
+    "platform": [
+      "android-t-qcom/frameworks",
+      "android-t-qcom/system",
+      "android-t-qcom/hardware",
+      "android-t-qcom/vendor",
+      "android-t-qcom/device",
+      "android-t-qcom/packages",
+      "android-t-qcom/miui",
+      "android-t-qcom/bionic",
+      "android-t-qcom/art",
+      "android-t-qcom/libcore",
+      "android-t-qcom/bootable",
+      "android-t-qcom/build"
     ]
   },
   "guide": "docs/INDEX_GUIDE.md",

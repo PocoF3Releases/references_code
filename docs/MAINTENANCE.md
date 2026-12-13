@@ -60,7 +60,7 @@ cleanup. Optional `--repository URL`, `--ref BRANCH_OR_TAG` and `--temp-dir PATH
 select another snapshot or temporary parent; `--help` lists them. The default
 command makes no report file and performs no synthetic fixture indexing.
 
-`python3 scripts/check.py --tests` is separate: it runs the 90 standalone tool
+`python3 scripts/check.py --tests` is separate: it runs the 93 standalone tool
 fixtures and the small consumer-harness regressions in `scripts/tests`. Those
 fixtures build only disposable synthetic indexes. Neither command belongs at
 chat startup or before ordinary searches.

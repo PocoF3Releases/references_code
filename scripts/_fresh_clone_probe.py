@@ -88,7 +88,7 @@ def probe(root):
         trees = {row["tree"] for row in workspace.query(root, None, "files", "*", prefixes=headers, limit=10)}
         require(trees == set(names), "Default Python API skipped a tree")
         checks.append({"check": "both-tree Python API with guards", "exit": 0})
-        rows, _ = query("empty tree/scope intersection", ["impl", "BPSNode", "--tree", "android-t-qcom", "--scope", "camera"])
+        rows, _ = query("empty tree/scope intersection", ["impl", "AudioFlinger", "--tree", "LA.UM.8.12.r1-11900-sm8250.0", "--scope", "frameworks"])
         require(not rows, "Empty intersection broadened selection")
         rows, _ = query("range past EOF", ["source", hit["path"], "--line", "100000000"])
         require(not rows, "Range past EOF produced rows")

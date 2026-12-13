@@ -41,8 +41,9 @@ python3 tools/repoindex workspace impl 'BPSNode::ExecuteProcessRequest' --tree L
 
 Use a named `--scope`, or a direct `--path-prefix tree/component`. Either intersects
 with repeatable `--tree` selections. Topics include camera, audio, display, video,
-radio, telephony, wifi, gps, sensors, nfc, security, devicetree, interfaces,
-xiaomi, performance, frameworks, hardware, vendor, apps, system, external and prebuilts;
+radio, telephony, wifi, bluetooth, gps, sensors, nfc, security, sepolicy,
+devicetree, interfaces, xiaomi, performance, platform, frameworks, hardware,
+vendor, apps, system, external and prebuilts;
 `scopes` shows exact paths. An empty intersection returns no hits. Defaults: 20 results, 400-character excerpts,
 12,000 stdout bytes. `source` returns a bounded line range. Raise limits only after
 narrowing; `--json` produces valid JSON Lines. `impl --context 1` is optional and
