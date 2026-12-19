@@ -72,7 +72,8 @@
       "android-t-qcom/frameworks/av/camera",
       "android-t-qcom/frameworks/av/services/camera",
       "android-t-qcom/hardware/interfaces/camera",
-      "android-t-qcom/system/media/camera"
+      "android-t-qcom/system/media/camera",
+      "android-t-qcom/vendor/xiaomi/proprietary/mivifwk"
     ],
     "audio": [
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio",
@@ -80,18 +81,27 @@
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-external",
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-auto",
       "LA.UM.8.12.r1-11900-sm8250.0/mm-audio-auto-cal",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/mm-audio",
       "LA.UM.8.12.r1-11900-sm8250.0/bluetooth",
       "android-t-qcom/frameworks/av",
       "android-t-qcom/hardware/interfaces/audio",
       "android-t-qcom/hardware/interfaces/soundtrigger",
-      "android-t-qcom/system/media/audio"
+      "android-t-qcom/system/media/audio",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/audio",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/mm-audio",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/avenhancements",
+      "android-t-qcom/vendor/xiaomi/proprietary/spkcal"
     ],
     "display": [
       "LA.UM.8.12.r1-11900-sm8250.0/display",
       "LA.UM.8.12.r1-11900-sm8250.0/display-devicetree",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/display",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/adreno_buildcfg",
       "LA.UM.8.12.r1-11900-sm8250.0/gles",
       "android-t-qcom/frameworks/native",
-      "android-t-qcom/hardware/interfaces/graphics"
+      "android-t-qcom/hardware/interfaces/graphics",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/display",
+      "android-t-qcom/vendor/xiaomi/proprietary/display"
     ],
     "radio": [
       "LA.UM.8.12.r1-11900-sm8250.0/qcril",
@@ -101,14 +111,19 @@
       "LA.UM.8.12.r1-11900-sm8250.0/qmi",
       "LA.UM.8.12.r1-11900-sm8250.0/qmi-framework",
       "android-t-qcom/hardware/interfaces/radio",
-      "android-t-qcom/hardware/ril"
+      "android-t-qcom/hardware/ril",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/qmi-framework"
     ],
     "performance": [
       "LA.UM.8.12.r1-11900-sm8250.0/android-perf",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/android-perf",
       "LA.UM.8.12.r1-11900-sm8250.0/thermal-engine",
       "LA.UM.8.12.r1-11900-sm8250.0/platform-boost",
       "android-t-qcom/hardware/interfaces/power",
-      "android-t-qcom/hardware/interfaces/thermal"
+      "android-t-qcom/hardware/interfaces/thermal",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/android-perf",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/perf-core",
+      "android-t-qcom/vendor/xiaomi/proprietary/perfctr"
     ],
     "external": [
       "android-t-qcom/external"
@@ -128,25 +143,34 @@
       "LA.UM.8.12.r1-11900-sm8250.0/mm-core",
       "LA.UM.8.12.r1-11900-sm8250.0/vpp",
       "LA.UM.8.12.r1-11900-sm8250.0/wfd",
-      "android-t-qcom/hardware/interfaces/media"
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/wfd",
+      "android-t-qcom/hardware/interfaces/media",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/wfd",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/mm-osal",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/mm-parser"
     ],
     "sensors": [
       "LA.UM.8.12.r1-11900-sm8250.0/sensors-see",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/sensors-see",
       "android-t-qcom/hardware/interfaces/sensors",
       "android-t-qcom/system/chre"
     ],
     "gps": [
       "LA.UM.8.12.r1-11900-sm8250.0/gps",
       "LA.UM.8.12.r1-11900-sm8250.0/gps-release",
-      "android-t-qcom/hardware/interfaces/gnss"
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/gps",
+      "android-t-qcom/hardware/interfaces/gnss",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/gps"
     ],
     "wifi": [
       "LA.UM.8.12.r1-11900-sm8250.0/wlan",
       "LA.UM.8.12.r1-11900-sm8250.0/wigig",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/wigig",
       "android-t-qcom/hardware/interfaces/wifi"
     ],
     "security": [
       "LA.UM.8.12.r1-11900-sm8250.0/securemsm",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/securemsm",
       "LA.UM.8.12.r1-11900-sm8250.0/sectools",
       "android-t-qcom/system/security",
       "android-t-qcom/system/sepolicy",
@@ -154,14 +178,25 @@
       "android-t-qcom/system/gatekeeper",
       "android-t-qcom/hardware/interfaces/security",
       "android-t-qcom/hardware/interfaces/keymaster",
-      "android-t-qcom/hardware/interfaces/gatekeeper"
+      "android-t-qcom/hardware/interfaces/gatekeeper",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/securemsm",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/cryptfs_hw"
     ],
     "telephony": [
       "LA.UM.8.12.r1-11900-sm8250.0/telephony-apps",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/telephony-apps",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/telephony-fwk",
       "LA.UM.8.12.r1-11900-sm8250.0/ims-ship",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/ims-ship",
       "LA.UM.8.12.r1-11900-sm8250.0/qcril-data-hal",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/qcrilOemHook",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/uim_remote_service",
       "LA.UM.8.12.r1-11900-sm8250.0/data",
-      "LA.UM.8.12.r1-11900-sm8250.0/cne"
+      "LA.UM.8.12.r1-11900-sm8250.0/cne",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/cne",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/ims",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/ims-ship",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/telephony-apps"
     ],
     "devicetree": [
       "LA.UM.8.12.r1-11900-sm8250.0/devicetree-4.19",
@@ -173,6 +208,7 @@
       "android-t-qcom/vendor/qcom/proprietary/interfaces",
       "android-t-qcom/vendor/qcom/opensource/commonsys-intf",
       "android-t-qcom/vendor/qcom/proprietary/commonsys-intf",
+      "android-t-qcom/vendor/xiaomi/proprietary/interfaces",
       "LA.UM.8.12.r1-11900-sm8250.0/interfaces",
       "LA.UM.8.12.r1-11900-sm8250.0/commonsys-intf"
     ],
@@ -185,7 +221,12 @@
     ],
     "bluetooth": [
       "LA.UM.8.12.r1-11900-sm8250.0/bluetooth",
-      "android-t-qcom/hardware/interfaces/bluetooth"
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/bt",
+      "android-t-qcom/hardware/interfaces/bluetooth",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/bluetooth",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/bluetooth_ext",
+      "android-t-qcom/vendor/qcom/opensource/commonsys/system/bt",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/bt"
     ],
     "sepolicy": [
       "android-t-qcom/system/sepolicy"
@@ -203,6 +244,21 @@
       "android-t-qcom/libcore",
       "android-t-qcom/bootable",
       "android-t-qcom/build"
+    ],
+    "wfd": [
+      "LA.UM.8.12.r1-11900-sm8250.0/wfd",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/wfd",
+      "android-t-qcom/vendor/qcom/proprietary/commonsys/wfd"
+    ],
+    "touch": [
+      "android-t-qcom/vendor/xiaomi/proprietary/touch"
+    ],
+    "fingerprint": [
+      "android-t-qcom/vendor/xiaomi/proprietary/mifingerprint"
+    ],
+    "vibrator": [
+      "android-t-qcom/hardware/interfaces/vibrator",
+      "LA.UM.8.12.r1-11900-sm8250.0/commonsys/fastmmi/module/vibrator"
     ]
   },
   "guide": "docs/INDEX_GUIDE.md",

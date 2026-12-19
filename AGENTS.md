@@ -19,7 +19,7 @@ python3 tools/repoindex workspace source android-t-qcom/hardware/libhardware/inc
 | Bounded lines of an indexed file | `source PATH --line N` |
 | Regex, camera tuning XML | scoped `text` (live files) |
 
-Narrow with `--scope` (`scopes`: 27 topics) or `--tree`. Identical prebuilt/VNDK
+Narrow with `--scope` (`scopes`: 31 topics), `--tree`, `--ext`, or `--exclude-prefix`. Identical prebuilt/VNDK
 copies print once as `(+N identical copies)`. Defaults: 20 results, 12 KB output;
 `--json` for machines. Indexed modes beat grepping whole trees and work without
 source folders. [Search recipes](docs/SEARCH.md) only as needed;

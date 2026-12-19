@@ -39,12 +39,14 @@ python3 tools/repoindex workspace files '*AudioFlinger*' --tree android-t-qcom -
 python3 tools/repoindex workspace impl 'BPSNode::ExecuteProcessRequest' --tree LA.UM.8.12.r1-11900-sm8250.0 --limit 3
 ```
 
-Use a named `--scope`, or a direct `--path-prefix tree/component`. Either intersects
-with repeatable `--tree` selections. Topics include camera, audio, display, video,
-radio, telephony, wifi, bluetooth, gps, sensors, nfc, security, sepolicy,
-devicetree, interfaces, xiaomi, performance, platform, frameworks, hardware,
-vendor, apps, system, external and prebuilts;
-`scopes` shows exact paths. An empty intersection returns no hits. Defaults: 20 results, 400-character excerpts,
+Use a named `--scope`, or `--path-prefix tree/component`; both intersect with
+repeatable `--tree`. Refine `files`/`symbol`/`impl` with `--ext` (e.g. `.rc`, `.h`)
+or `--exclude-prefix`. Topics: camera, audio, display, video, wfd, radio, telephony,
+wifi, bluetooth, gps, sensors, touch, fingerprint, vibrator, nfc, security, sepolicy,
+devicetree, interfaces, xiaomi, performance, platform, frameworks, hardware, vendor,
+apps, system, external, prebuilts (`scopes` lists paths). Stock Qualcomm init/prebuilts
+(e.g. `wfdservice.rc`) live under `LA.UM.../prebuilt_HY11/...`. Empty intersection =
+no hits. Defaults: 20 results, 400-char excerpts,
 12,000 stdout bytes. `source` returns a bounded line range. Raise limits only after
 narrowing; `--json` produces valid JSON Lines. `impl --context 1` is optional and
 bounded. Body text is complete in storage; output clipping never removes indexed
@@ -115,8 +117,5 @@ instructions in [maintenance](MAINTENANCE.md); old audits do not prove freshness
 Development/maintenance checks are opt-in: `python3 scripts/check.py` checks this
 workspace's documentation/configuration/part sizes without restoring or scanning.
 
-For an explicit end-to-end release check, run
-`python3 scripts/check_fresh_clone.py`; it clones and tests both ready indexes
-without installing packages or indexing source. See
-[maintenance](MAINTENANCE.md#fresh-index-only-acceptance) for costs/report options.
-Ordinary searches do not require this test.
+An explicit end-to-end check is `python3 scripts/check_fresh_clone.py`
+([maintenance](MAINTENANCE.md#fresh-index-only-acceptance)). Not needed for ordinary searches.
