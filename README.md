@@ -1,45 +1,46 @@
-# Android reference workspace
+# Android reference sources
 
-Historical Android/Qualcomm sources with ready file, declaration and complete
-source-text indexes (C/C++ incl. headers, Java/Kotlin, AIDL/HAL, XML, build files). Source/tool folders are ordinary Git files; no submodules or LFS.
-Queries restore caches automatically and never rebuild source indexes.
+Older Xiaomi and Qualcomm code, used to see how stock software did something when we work on the POCO F3 (alioth). Ready indexes search it without downloading the sources. It is for reading: nothing here is an Android 17 build input.
+
+[Search recipes](docs/SEARCH.md) · [Where it comes from](docs/SOURCE_MAP.md) · [Project notes](https://github.com/PocoF3Releases/Agents.md)
+
+## Search it
+
+Needs Linux or WSL, Python 3 and SQLite with FTS5. Nothing to install.
 
 ```bash
 git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/PocoF3Releases/references_code.git
 cd references_code
 git sparse-checkout set tools/repoindex index docs evidence scripts
-python3 tools/repoindex workspace impl 'AudioFlinger::checkAttributionSourcePackage' --limit 10
-python3 tools/repoindex workspace source android-t-qcom/frameworks/av/services/audioflinger/AudioFlinger.cpp --line 283 --limit 20
+python3 tools/repoindex workspace impl 'BPSNode::ExecuteProcessRequest' --scope camera --limit 5
 ```
 
-Both trees are selected by default. `--tree` selects one; `--scope` selects a topic.
-Output is human-readable and bounded; add `--json` for JSON Lines. No initial scan,
-model service, package installation, environment creation or setup script is needed. Linux/WSL and SQLite with
-FTS5/trigram support are required; ripgrep is optional for live text searches.
+This downloads about 760 MiB. The first search unpacks up to 3.9 GiB.
 
-- [Search recipes and index-only checkout](docs/SEARCH.md)
-- [Source provenance](docs/SOURCE_MAP.md)
-- [Current sizes/counts](docs/INDEX_GUIDE.md)
-- [Validation and evidence](docs/VALIDATION.md)
-- [Workspace maintenance and local checks](docs/MAINTENANCE.md)
-- [Standalone repoindex documentation](tools/repoindex/README.md)
+| To find | Use |
+| --- | --- |
+| A file | `files '*AudioFlinger*'` |
+| A C/C++ declaration | `symbol NAME` |
+| Exact text in code | `impl 'text'` |
+| Lines of a file | `source PATH --line N --limit 20` |
 
-`repoindex.json` owns tree names, scopes and benchmark cases. `index/` owns ready
-bundles; `evidence/` owns current source/audit/measurement records. Generic code,
-documentation and tests live together in `tools/repoindex/`, copied from the
-[canonical tool](https://github.com/johnmart19/repoindex). Search/reindex/benchmark scripts remain small compatibility shims;
-`scripts/check.py` owns workspace validation. The independent development checkout
-is `~/tools/repoindex`; this pinned copy works without it.
+Narrow with `--scope` or `--tree`; `--json` is for scripts.
 
-Source contents/notices are preserved. These partial historical references do not
-establish Android 17 buildability or device behavior. Active project decisions:
-[workhub](https://github.com/PocoF3Releases/Agents.md).
+## Branches
 
-Agents start with [AGENTS.md](AGENTS.md), then the relevant search recipe.
-Claude Code loads the same rules through [CLAUDE.md](CLAUDE.md); no separate index
-or model-specific search setup is required.
-Do not load the generated census, evidence JSON or whole source files by default.
+`main` has the tool and two indexed trees: `android-t-qcom/` (Android 13, Qualcomm and Xiaomi) and `LA.UM.8.12.r1-11900-sm8250.0/` (Qualcomm SM8250). The others are not indexed:
 
-Explicit fresh-clone acceptance: `python3 scripts/check_fresh_clone.py`. It checks
-both ready indexes without installs or rebuilding; [details](docs/MAINTENANCE.md#fresh-index-only-acceptance).
-This downloads the bundles again and is not a chat-startup command.
+| Branch | Holds |
+| --- | --- |
+| `frameworks_*`, `art`, `bionic`, `external_dng_sdk` | Xiaomi changes on AOSP 13 |
+| `clo_frameworks_*` | Xiaomi changes on Qualcomm's Android 13 |
+| `vendor_xiaomi_*` | Xiaomi's own framework code |
+| `android13-miui14-cn_beta` | C/C++ files of a MIUI 14 tree |
+
+## Maintain it
+
+[Index sizes](docs/INDEX_GUIDE.md) · [Validation](docs/VALIDATION.md) · [Maintenance](docs/MAINTENANCE.md) · [Tool](tools/repoindex/README.md). Agents start with [AGENTS.md](AGENTS.md).
+
+## Credits
+
+Code belongs to its owners; notices are kept. Search tool: [repoindex](https://github.com/johnmart19/repoindex).
