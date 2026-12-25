@@ -16,7 +16,7 @@ Other live files were checked by path/size/mtime. Source trees were unchanged.
 Text normalization is disclosed in the tool's
 [format reference](../tools/repoindex/docs/FORMAT.md).
 
-The standalone suite contains 91 fixtures without resource warnings, including all six migrated consumer
+The standalone suite contains 95 fixtures without resource warnings, including all six migrated consumer
 contracts, source-free queries, output/JSON budgets, guide ownership and explicit
 maintenance completion. It requires no consumer checkout or real source scan.
 Current [measurements](../evidence/benchmarks.json) and the generated
@@ -51,7 +51,7 @@ both indexes, guarded API/CLI queries, bounded output, expected errors and
 unchanged bundles/databases/worktree. Its temporary clone was removed afterward.
 The command never invokes source ingestion or synthetic fixture builds.
 
-Separately, 91 canonical fixtures and 3 consumer-harness regressions pass. The
+Separately, 95 canonical fixtures and 3 consumer-harness regressions pass. The
 consumer tests cover the guarded probe, missing chunks under Python optimization,
 and cleanup/reporting after clone failure. Their inputs are tiny synthetic trees;
 they do not rebuild either real source index. Python/SQLite remain runtime

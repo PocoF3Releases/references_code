@@ -24,7 +24,7 @@ copies print once as `(+N identical copies)`. Defaults: 20 results, 12 KB output
 `--json` for machines. Indexed modes beat grepping whole trees and work without
 source folders. [Search recipes](docs/SEARCH.md) only as needed;
 [maintenance](docs/MAINTENANCE.md) owns refresh/acceptance checks.
-Tool code/docs/tests belong in `tools/repoindex` (develop in `~/tools/repoindex`);
+Tool code/docs/tests belong in `tools/repoindex` (develop in a separate clone of johnmart19/repoindex);
 config/evidence belong here. Preserve source bytes, licenses and legacy branches.
 These references are separate from active Android 17 build/device acceptance.
 Workhub: https://github.com/PocoF3Releases/Agents.md .

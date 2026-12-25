@@ -11,5 +11,5 @@ Original nested Git metadata and verified pre-cleanup history bundles are retain
 locally under ignored `.cache/`. Workspace configuration and measured evidence
 belong to this consumer, not upstream.
 
-Development checkout: `~/tools/repoindex` (independent Git repository). The
+Develop in a separate clone of the source repository above. The
 consumer copy stays pinned and standalone; no symlink to that checkout is used.

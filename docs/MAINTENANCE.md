@@ -75,7 +75,7 @@ are thin compatibility routes and must not acquire a second implementation.
 The fresh-clone driver, its internal probe and consumer tests belong here because
 their smoke samples describe this workspace, not generic repoindex behavior.
 
-Develop in independent `~/tools/repoindex`. The implementation is a package under
+Develop in a separate clone of [johnmart19/repoindex](https://github.com/johnmart19/repoindex). The implementation is a package under
 `src/repoindex/`; keep that entire directory when vendoring. See its
 [development map](../tools/repoindex/docs/DEVELOPMENT.md) for module ownership and
 installed-package checks. Refresh from a verified canonical commit; do not link
